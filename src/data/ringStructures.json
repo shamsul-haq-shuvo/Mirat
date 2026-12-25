@@ -1,0 +1,127 @@
+{
+  "_meta": {
+    "description": "Verified scholarly ring-structure (chiastic symmetry) pairings keyed by Surah number. Only well-documented structural correspondences are included; unverified pairs remain unlabeled.",
+    "schema": {
+      "surahNumber": {
+        "source": "Brief scholarly reference",
+        "pairs": [
+          {
+            "verses": [1, 7],
+            "title": "Short neutral label",
+            "colorTheme": "#HEX",
+            "summary": "Concise single-line description of the documented mirror correspondence."
+          }
+        ]
+      }
+    }
+  },
+  "1": {
+    "source": "Well-documented thematic symmetry in Al-Fatiha (e.g., Neal Robinson, Raymond Farrin)",
+    "pairs": [
+      {
+        "verses": [1, 7],
+        "title": "Opening Praise & Blessed Path",
+        "colorTheme": "#E3C567",
+        "summary": "Invoking Allah's name and mercy opens the Surah and mirrors the closing prayer for the path of those blessed."
+      },
+      {
+        "verses": [2, 6],
+        "title": "Lordship & Straight Guidance",
+        "colorTheme": "#6EE7B7",
+        "summary": "Affirming praise to the Lord of all worlds corresponds with seeking His guidance to the straight path."
+      },
+      {
+        "verses": [3, 5],
+        "title": "Divine Mercy & Seeking Aid",
+        "colorTheme": "#7DD3FC",
+        "summary": "Declaring His all-encompassing mercy frames the covenant of turning solely to Him for worship and help."
+      },
+      {
+        "verses": [4, 4],
+        "title": "Center Pivot — Master of Judgment",
+        "colorTheme": "#F59E0B",
+        "summary": "The exact midpoint turns the Surah from praise of Allah in the third person toward direct address and accountability."
+      }
+    ]
+  },
+  "2": {
+    "source": "Macro ring symmetry of Surah Al-Baqarah (Neal Robinson, Raymond Farrin)",
+    "pairs": [
+      {
+        "verses": [1, 286],
+        "title": "Book of Guidance & Final Supplication",
+        "colorTheme": "#E3C567",
+        "summary": "Al-Baqarah's opening scripture framing echoes its closing covenantal prayer for mercy and relief from burdens."
+      },
+      {
+        "verses": [2, 285],
+        "title": "Faith in the Unseen & Messenger's Creed",
+        "colorTheme": "#6EE7B7",
+        "summary": "The opening description of true guidance corresponds with the closing affirmation of faith by the Messenger and believers."
+      },
+      {
+        "verses": [143, 144],
+        "title": "Center Pivot — The Middle Nation",
+        "colorTheme": "#F59E0B",
+        "summary": "At the literal numeric center of 286 verses, Allah designates the believers as a balanced middle community (ummatan wasatan)."
+      }
+    ]
+  },
+  "108": {
+    "source": "Classical 3-verse symmetry of Surah Al-Kawthar",
+    "pairs": [
+      {
+        "verses": [1, 3],
+        "title": "Abundance vs. Cut Off",
+        "colorTheme": "#E3C567",
+        "summary": "The gift of abundant goodness to the Prophet directly contrasts with the adversary being left without legacy."
+      },
+      {
+        "verses": [2, 2],
+        "title": "Center Pivot — Prayer & Sacrifice",
+        "colorTheme": "#F59E0B",
+        "summary": "Devotion to Allah through prayer and sacrifice stands at the heart of the Surah, linking divine favor to gratitude."
+      }
+    ]
+  },
+  "112": {
+    "source": "Classical 4-verse symmetry of Surah Al-Ikhlas",
+    "pairs": [
+      {
+        "verses": [1, 4],
+        "title": "Absolute Oneness & Incomparability",
+        "colorTheme": "#E3C567",
+        "summary": "Proclaiming Allah as uniquely One mirrors the concluding affirmation that nothing whatsoever is comparable to Him."
+      },
+      {
+        "verses": [2, 3],
+        "title": "Self-Sufficiency & Transcendence",
+        "colorTheme": "#6EE7B7",
+        "summary": "Allah as the Eternal Refuge (As-Samad) directly entails that He neither begets nor is born."
+      }
+    ]
+  },
+  "114": {
+    "source": "Classical 6-verse symmetry of Surah An-Nas",
+    "pairs": [
+      {
+        "verses": [1, 6],
+        "title": "Lord of Mankind & All Sources of Harm",
+        "colorTheme": "#E3C567",
+        "summary": "Seeking refuge in the Lord of mankind encloses the closing reference to whispers from both jinn and humankind."
+      },
+      {
+        "verses": [2, 5],
+        "title": "Sovereign of Mankind & Human Hearts",
+        "colorTheme": "#6EE7B7",
+        "summary": "Allah's sovereignty over humanity answers the unseen whispering that targets the breasts of mankind."
+      },
+      {
+        "verses": [3, 4],
+        "title": "God of Mankind & The Retreating Whisperer",
+        "colorTheme": "#7DD3FC",
+        "summary": "The central pair juxtaposes devotion to the One God against the evil of the retreating whisperer (al-waswas)."
+      }
+    ]
+  }
+}

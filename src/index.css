@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #071f18;
+    color: #f4ecd8;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom subtle scrollbars for emerald manuscript aesthetic */
+.emerald-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(201, 168, 76, 0.3) transparent;
+}
+
+.emerald-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.emerald-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.emerald-scroll::-webkit-scrollbar-thumb {
+  background: rgba(201, 168, 76, 0.28);
+  border-radius: 999px;
+}
+
+.emerald-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(227, 197, 103, 0.5);
+}
+
+/* Arabic Uthmani crisp diacritics rendering */
+.quran-arabic {
+  font-family: 'Scheherazade New', 'Amiri', serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.15;
+  font-feature-settings: 'liga' 1, 'dlig' 1, 'calt' 1, 'mark' 1, 'mkmk' 1;
+  text-rendering: optimizeLegibility;
+}
+
+.quran-bangla {
+  font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;
+  line-height: 1.85;
+}
+
+.quran-english {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  line-height: 1.6;
+}
+
+/* Smooth GPU-accelerated curtain split */
+.curtain-top {
+  transition: transform 0.85s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.65s ease;
+  will-change: transform, opacity;
+}
+
+.curtain-bottom {
+  transition: transform 0.85s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.65s ease;
+  will-change: transform, opacity;
+}
+
+/* Subtle glass manuscript card */
+.medallion-card {
+  background: radial-gradient(
+    circle at 30% 24%,
+    rgba(26, 62, 49, 0.82) 0%,
+    rgba(10, 32, 25, 0.92) 72%,
+    rgba(5, 19, 15, 0.96) 100%
+  );
+  border: 1px solid rgba(201, 168, 76, 0.26);
+  box-shadow:
+    0 10px 28px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(227, 197, 103, 0.16);
+  transition:
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.32s ease,
+    box-shadow 0.32s ease;
+}
+
+.medallion-card:hover {
+  transform: translateY(-4px) scale(1.03);
+  border-color: rgba(227, 197, 103, 0.62);
+  box-shadow:
+    0 16px 36px rgba(0, 0, 0, 0.45),
+    0 0 28px rgba(201, 168, 76, 0.2),
+    inset 0 1px 0 rgba(227, 197, 103, 0.38);
+}
+
+.medallion-card:focus-visible {
+  outline: 2px solid #e3c567;
+  outline-offset: 3px;
+}
+
+/* Subtle floating fade for verse swaps */
+.verse-content-enter {
+  animation: fadeUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .curtain-top,
+  .curtain-bottom,
+  .medallion-card,
+  .verse-content-enter {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

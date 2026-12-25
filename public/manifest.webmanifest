@@ -1,0 +1,19 @@
+{
+  "name": "Mirat — Mirrored Quran Reader",
+  "short_name": "Mirat",
+  "description": "Explore the Noble Quran in a mirrored split-screen (Ring Composition) reading experience with authentic Uthmani script, English & Bangla translations, and verified context.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#071F18",
+  "theme_color": "#071F18",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
